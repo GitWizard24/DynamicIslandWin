@@ -1,0 +1,8 @@
+{
+  "version": "1.0.5",
+  "baseRawUrl": "https://raw.githubusercontent.com/GitWizard24/DynamicIslandWin/main/Publish",
+  "files": [
+    { "path": "DynamicIslandWin.dll", "sha256": "<SHA256_OF_DLL>" },
+    { "path": "DynamicIslandWin.exe", "sha256": "<SHA256_OF_EXE>" }
+  ]
+}
