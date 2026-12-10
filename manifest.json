@@ -1,8 +1,11 @@
 {
-  "version": "1.0.5",
-  "baseRawUrl": "https://raw.githubusercontent.com/GitWizard24/DynamicIslandWin/main/Publish",
-  "files": [
-    { "path": "DynamicIslandWin.dll", "sha256": "<SHA256_OF_DLL>" },
-    { "path": "DynamicIslandWin.exe", "sha256": "<SHA256_OF_EXE>" }
-  ]
+    "version":  "1.0.6",
+    "publisher":  "Nexora Labs",
+    "baseRawUrl":  "https://github.com/GitWizard24/DynamicIslandWin/releases/download/v1.0.6",
+    "files":  [
+                  {
+                      "path":  "DynamicIslandWin.exe",
+                      "sha256":  "156E33C3D1569778D5080835C3541B300DFA9BFE2391CA364C3B02EBC519998D"
+                  }
+              ]
 }
