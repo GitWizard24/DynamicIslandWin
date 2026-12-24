@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.6",
+    "version":  "1.0.8",
     "publisher":  "Nexora Labs",
-    "baseRawUrl":  "https://github.com/GitWizard24/DynamicIslandWin/releases/download/v1.0.6",
+    "baseRawUrl":  "https://github.com/GitWizard24/DynamicIslandWin/releases/download/v1.0.8",
     "files":  [
                   {
                       "path":  "DynamicIslandWin.exe",
